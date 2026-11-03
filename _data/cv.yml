@@ -1,29 +1,40 @@
 cv:
-  name: Yuan Tong
+  name: Tong Yuan
 
   sections:
     General Information:
       - label: Languages Skills
-        details: "IELTS: 7 CET-4: 613"
+        details: "IELTS: 7.5, CET-4: 613"
       - label: Programming
-        details: Python, C/C++, Matlab, Scala
-      - label: Technic
-        details: Shell, LaTex, Linux system maintain
+        details: C++, Python, Java, Matlab
+      - label: Frameworks
+        details: PyTorch, Transformers, vLLM, SGLang
 
     Education:
-      - studyType: Master of Philosophy in Data Science and Analysis
+      - studyType: PhD in Data Science and Analytics
+        institution: The Hong Kong University of Science and Technology (Guangzhou)
+        start_date: "2024-09"
+        end_date: "2028-06"
+        highlights:
+          - Data Science and Analytics Thrust, Information Hub
+          - Machine Learning System Lab, supervised by Prof. Zeyi Wen
+          - Expected graduation in June 2028
+
+      - studyType: Master of Philosophy in Data Science and Analytics
         institution: The Hong Kong University of Science and Technology (Guangzhou)
         start_date: "2022-09"
+        end_date: "2024-07"
         highlights:
-          - Red Bird MPhil Program
-          - High Performance Machine Learning System Lab
+          - Data Science and Analytics Thrust, Information Hub
+          - Machine Learning System Lab, supervised by Prof. Zeyi Wen
+          - GPA 3.67/4.3
 
-      - studyType: Exchange
+      - studyType: Semester Exchange
         institution: The Hong Kong Polytechnic University (HK PolyU)
         start_date: "2021-09"
         end_date: "2021-12"
         highlights:
-          - Enroll as an exchange student at Department of Computing.
+          - Department of Computing
 
       - studyType: Bachelor of Engineering in Microelectronics Science and Engineering
         institution: Southern University of Science and Technology (SUSTech)
@@ -32,59 +43,63 @@ cv:
         highlights:
           - School of Microelectronics (SME)
           - High Speed EDA Lab
+          - GPA 3.67/4
 
     Awards:
+      - title: ASC26 Student Cluster Competition
+        date: 2026
+        summary: Second Prize as Coach (together with another team that won first prize)
+
       - title: ISC-22 Student Cluster Competition
         date: 2022
         summary: Third winner as team member
 
       - title: SC-21 Student Cluster Competition
         date: 2021
-        summary: The third winner as team member
+        summary: Third winner as team member
+
+      - title: ASC 20-21 Student Supercomputer Challenge
+        date: 2021
+        summary: Second Prize as team leader
 
       - title: APAC-AI Student Supercomputer Competition
         date: 2020
-        summary: The third winner as team member
+        summary: Third Prize as team member
 
       - title: SME Innovation Competition
         date: 2020
-        summary: First Prize as team member, second prize as team leader (Two projects that I take part in won prizes)
-
-      - title: ASC 20-21 Student Supercomputer Challenge
-        date: 2019
-        summary: Second Prize as team leader
+        summary: First Prize as team member, second prize as team leader
 
     Honors:
-      - bullet: "**Excellent graduate of college** (2022) — Awarded by SUSTech SME"
-      - bullet: "**Outstanding thesis** (2022) — Awarded by SUSTech"
-      - bullet: "**Scholarship for excellent students (Third Prize)** (2019 - 2023) — For Three years, awarded by SUSTech"
+      - bullet: "**Excellent Graduate of College** (2022) — Awarded by SUSTech SME"
+      - bullet: "**Outstanding Thesis** (2022) — Awarded by SUSTech"
+      - bullet: "**Scholarship for Excellent Students (Third Prize)** (2019 - 2022) — For three years, awarded by SUSTech"
       - bullet: "**Scholarship for Freshman** (2018) — Third Prize, awarded by SUSTech"
 
     Experience:
-      - position: FPGA Application Engineer
-        company: Pango Microsystem Ltd
+      - position: Coach
+        company: HKUST(GZ) DSA HPC Team
+        start_date: "2023-09"
+        highlights:
+          - Lead the HPC team to participate in the ASC Student Supercomputer Challenge, and entered the final of ASC26.
+
+      - position: Teaching Assistant
+        company: Red Bird Challenge Camp
+        start_date: "2022-06"
+        end_date: "2022-08"
+        highlights:
+          - Also served in 2023-08.
+
+      - position: FPGA Application Engineer (Intern)
+        company: Pango Micro-system Ltd
         start_date: "2021-06"
         end_date: "2021-07"
         highlights:
-          - Took my summer internship as a FPGA engineer at Application Engineering Department of Pango Micro-system Ltd.
-          - Successfully identified a time-constrain error, a timing sequence error and found a feasible solution to solve them.
-
-      - position: Team Member
-        company: HKUST(GZ) HPC Community Manager Team
-        start_date: "2022-12"
-        highlights:
-          - Manage clusters and workstations for teaching and learning.
+          - Application Engineering Department.
 
       - position: Team Member
         company: SUSTech HPC Club/Team
         start_date: "2019-09"
         end_date: "2022-06"
         highlights:
-          - Attending multiple Super-computing competition worldwide
-
-      - position: Team Member
-        company: SUSTech Computer Research Association
-        start_date: "2019-09"
-        end_date: "2022-06"
-        highlights:
-          - Establishing, maintaining and promotion mirror sites and other services, assist the preparation of Linux and Latex lectures.
+          - Participated in multiple supercomputing competitions worldwide.
