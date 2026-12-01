@@ -2,13 +2,13 @@ cv:
   name: Tong Yuan
 
   sections:
-    General Information:
-      - label: Languages Skills
-        details: "IELTS: 7.5, CET-4: 613"
-      - label: Programming
-        details: C++, Python, Java, Matlab
-      - label: Frameworks
-        details: PyTorch, Transformers, vLLM, SGLang
+    Current Status and Research Interests:
+      - label: Expected graduation time
+        details: June 2028
+      - label: Current research focus
+        details: LLM efficiency, including speculative decoding and LLM context compression (training-based and training-free)
+      - label: Other research interests
+        details: LLM agents, hardware acceleration, unified memory architectures (e.g., DGX Spark, Apple Silicon), model architectures (e.g., Engram)
 
     Education:
       - studyType: PhD in Data Science and Analytics
@@ -44,6 +44,19 @@ cv:
           - School of Microelectronics (SME)
           - High Speed EDA Lab
           - GPA 3.67/4
+
+    Publications:
+      - title: "Strong Drafts Need Compact Memories: Long-Context Speculative Decoding with Compressed KV Cache"
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7wgDEIEAAAAJ&citation_for_view=7wgDEIEAAAAJ:u-x6o8ySG0sC
+        date: "2026"
+        publisher: "Findings of EMNLP 2026. **Tong Yuan**, Chengxi Liao, Zeyi Wen"
+        summary: Training a small draft model to obtain the ability to compress text, thereby achieving faster draft speed and better draft performance in long-context scenarios.
+
+      - title: Preserving Data Privacy in Learning Causal Structure with Fully Homomorphic Encryption
+        url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7wgDEIEAAAAJ&citation_for_view=7wgDEIEAAAAJ:9yKSN-GCB0IC
+        date: "2023"
+        publisher: "arXiv. Jian Yang, **Tong Yuan**, Qinbin Li, Zeyi Wen, Xiaofang Zhou"
+        summary: Performing Bayesian Network Structure Learning on encrypted data.
 
     Awards:
       - title: ASC26 Student Cluster Competition
